@@ -40,3 +40,24 @@
 .read-the-docs {
   color: #888;
 }
+
+
+
+/* Fast slide-up fade animation */
+@keyframes toastSlideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.Toastify__toast {
+  animation: toastSlideUp 0.25s ease-out !important;
+  border-radius: 12px !important;
+  font-size: 15px;
+  padding: 12px 14px !important;
+}
